@@ -109,7 +109,7 @@ Contact: Emmanuel Lujan (eljn AT mit DOT edu).
 ### Numerical linear algebra projects 
 Mentors: Rabab Alomairy and Evelyne Ringoot
 
-E.g. matrix decompositions algorithms for GPUS, migration of BLAS routines (C) to Julia language and other numerical linear algebra. Interested students who have taken 18.06 or equivalent, and have experience in either julia or C/C++, (great if experience with slurm/supercomputers), please reach out to Evelyne Ringoot and Rabab Alomairy with a resume and github profile link.
+E.g. matrix decompositions algorithms for GPUS, migration of BLAS routines (C) to Julia language and other numerical linear algebra. Interested students should have taken 18.06 or equivalent, and have experience in either julia or C/C++, (great if experience with slurm/supercomputers); or have experience with lean formalization. Please reach out to Evelyne Ringoot and Rabab Alomairy with a resume and github profile link.
 
 # Projects (additional for 18.337)
 
