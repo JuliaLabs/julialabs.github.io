@@ -70,6 +70,11 @@ If you are interested in any of these projects and are a current MIT student loo
 
 A large list of projects in scientific machine learning can be found [here](https://sciml.ai/dev/#projects_lists). Take that list as a set of ideas from which larger projects can be chosen.
 
+### Lean formalization (fall 2026 - spring 2027)
+Mentors:Evelyne Ringoot
+
+We welcome applications from UROPs with experience in lean formalization who are interested in working on formalizing parallel computing algorithms. Please reach out to Evelyne Ringoot with a resume, github link, and description of your experience.
+
 #### AMDGPU.jl
 Mentor: Julian Samaroo
 
